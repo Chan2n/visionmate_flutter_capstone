@@ -349,7 +349,7 @@ class _HomePageState extends State<HomePage>
 
     if (response.contains("no")) {
       micLocked = false;
-      return _assistantSpeak("Okay, cancelling the call.");
+      return _assistantSpeak("Okay, cancelling the call");
     }
 
     // Did not understand
