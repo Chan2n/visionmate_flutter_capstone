@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "390700130437",
+    "project_id": "visualmate-f9cbb",
+    "storage_bucket": "visualmate-f9cbb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390700130437:android:88011656446b898a0bc9ec",
+        "android_client_info": {
+          "package_name": "com.example.visionmatecapstone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCc9V6PGqOcUuizYoy9ddyn9jdxZuhm6aM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
